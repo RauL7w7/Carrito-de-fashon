@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa - Carrito de Compras</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">BALONAZOS
+            </h1>
+            <div class="cart-toggle" id="cartToggle">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/2.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON ORIGINAL</h3>
+                        <p class="product-price">$29.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #FF6B6B;" data-color="Rojo"></button>
+                            <button class="color-option" style="background-color: #4ECDC4;" data-color="Turquesa"></button>
+                            <button class="color-option" style="background-color: #45B7D1;" data-color="Azul"></button>
+                        </div>
+                        <p class="product-description">Capa exterior: Hecha de cuero sintético, poliuretano (PU) o PVC. El poliuretano se utiliza en balones de alta calidad y competición.</p>
+                        <button class="add-to-cart" data-id="1" data-name="Blusa Elegante" data-price="29.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/images (1).jfif" alt="Pantalones formales clásicos para hombre con corte elegante">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON CLASICO</h3>
+                        <p class="product-price">$49.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #34495E;" data-color="Azul Oscuro"></button>
+                            <button class="color-option" style="background-color: #95A5A6;" data-color="Gris"></button>
+                            <button class="color-option" style="background-color: #F39C12;" data-color="Mostaza"></button>
+                        </div>
+                        <p class="product-description">Materiales: Se han introducido materiales sintéticos como el poliuretano para mejorar la durabilidad y el rendimiento.</p>
+                        <button class="add-to-cart" data-id="2" data-name="Jeans Clásicos" data-price="49.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/images (6).jfif" alt="Pantalones formales clásicos para hombre con corte elegante">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON MUNDIAL 2014</h3>
+                        <p class="product-price">$59.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #9B59B6;" data-color="Púrpura"></button>
+                            <button class="color-option" style="background-color: #E74C3C;" data-color="Rojo"></button>
+                            <button class="color-option" style="background-color: #1ABC9C;" data-color="Verde Agua"></button>
+                        </div>
+                        <p class="product-description">Balones inteligentes: La tecnología "Connected Ball" de Adidas se usó en la Eurocopa 2024 y en el Mundial 2026. Integra un chip que envía datos en tiempo real a los árbitros, ayudando a la toma de decisiones, como en el fuera de juego semiautomatizado.</p>
+                        <button class="add-to-cart" data-id="3" data-name="Vestido Floral" data-price="59.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/12312321312.jfif" alt="Chaqueta moderna para hombre con diseño elegante y aspecto premium">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON MODERNO</h3>
+                        <p class="product-price">$79.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #2C3E50;" data-color="Negro"></button>
+                            <button class="color-option" style="background-color: #7F8C8D;" data-color="Gris Oscuro"></button>
+                            <button class="color-option" style="background-color: #16A085;" data-color="Verde Oscuro"></button>
+                        </div>
+                        <p class="product-description">Cámara de aire: Una vejiga de goma de látex o de butilo que retiene el aire. Las de butilo ofrecen una mayor retención del aire, mientras que las de látex proporcionan una mejor sensación al tacto.</p>
+                        <button class="add-to-cart" data-id="4" data-name="Chaqueta Moderna" data-price="79.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/images (14).jfif">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON BASICO NIÑOS</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #FFFFFF; border: 1px solid #eee;" data-color="Blanco"></button>
+                            <button class="color-option" style="background-color: #000000;" data-color="Negro"></button>
+                            <button class="color-option" style="background-color: #E67E22;" data-color="Naranja"></button>
+                        </div>
+                        <p class="product-description">Balón de fútbol: De forma esférica, tamaño 5 para adultos, con una circunferencia de 68-70 cm.</p>
+                        <button class="add-to-cart" data-id="5" data-name="Camiseta Básica" data-price="19.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="imagenes/images (5).jfif" alt="Pantalones formales clásicos para hombre con corte elegante">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BALON PARA ADULTOS</h3>
+                        <p class="product-price">$64.99</p>
+                        <div class="color-options">
+                            <span>Colores:</span>
+                            <button class="color-option" style="background-color: #34495E;" data-color="Azul Marino"></button>
+                            <button class="color-option" style="background-color: #7D3C98;" data-color="Morado"></button>
+                            <button class="color-option" style="background-color: #1A5276;" data-color="Azul Oscuro"></button>
+                        </div>
+                        <p class="product-description"> Capa intermedia: Frecuentemente de lona, algodón o poliéster, que añade estructura y soporte.
+                        </p>
+                        <button class="add-to-cart" data-id="6" data-name="Pantalones Formales" data-price="64.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart-message" id="emptyCartMessage">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
